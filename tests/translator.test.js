@@ -8,7 +8,7 @@ const testCases = [
   { id: 'Pos_Fun_0003', input: 'vahaama enna', type: 'positive' },
   { id: 'Pos_Fun_0004', input: 'mama gedhara yanavaa', type: 'positive' },
   { id: 'Pos_Fun_0005', input: 'mama chema karannee nae', type: 'positive' },
-  { id: 'Pos_Fun_0006', input: 'mama gedhara yanavaa, haebaevi vahina nisaa dhaenna yanne nae', type: 'positive' },
+  { id: 'Pos_Fun_0006', input: 'mama gedhara yanavaa ,haebaeyi vahina nisaa dhaenma yanne naee', type: 'positive' },
   { id: 'Pos_Fun_0007', input: 'oya enavaanam mama balan innavaa', type: 'positive' },
   { id: 'Pos_Fun_0008', input: 'mata baya hithenavaa', type: 'positive' },
   { id: 'Pos_Fun_0009', input: 'ehema karapan', type: 'positive' },
@@ -29,8 +29,8 @@ const testCases = [
   { id: 'Pos_Fun_0024', input: 'dhitvaa suLi kuNaatuva samaGa aethi vuu gQQvathura saha naayayacem heethuven maarga sQQvarDhana aDhikaariya sathu maarga kotas 430k vinaashayata pathva aethi athara, chi samastha dhiga pramaNaya kiloomiitar 300k pamaNa vana bava pravaahana,mahaamaarga saha naagarika sQQvarDhana amaathYA bimal rathnaayaka saDHahan kaLeeya.', type: 'positive' },
   
   // 10 Negative Cases - CHANGED TO SUPER INVALID INPUTS
-  { id: 'Neg_Fun_0001', input: '', type: 'negative' }, // Empty
-  { id: 'Neg_Fun_0002', input: '   ', type: 'negative' }, // Only spaces
+  { id: 'Neg_Fun_0001', input: 'SELECT * FROM users WHERE id=1', type: 'negative' }, // Empty
+  { id: 'Neg_Fun_0002', input: '<div>content</div> ', type: 'negative' }, // Only spaces
   { id: 'Neg_Fun_0003', input: '!!!!!!!!!!', type: 'negative' }, // Only !
   { id: 'Neg_Fun_0004', input: '??????????', type: 'negative' }, // Only ?
   { id: 'Neg_Fun_0005', input: '@@@@@@@@@@', type: 'negative' }, // Only @
@@ -40,8 +40,8 @@ const testCases = [
   { id: 'Neg_Fun_0009', input: '^^^^^^^^^^', type: 'negative' }, // Only ^
   { id: 'Neg_Fun_0010', input: '&&&&&&&&&&', type: 'negative' }, // Only &
   
-  // 1 UI Test Case - SYSTEM SHOULD WORK
-  { id: 'Pos_UI_0001', input: '😊', type: 'ui' }
+  // 1 UI Test Case - SYSTEM SHOULD WORKn
+  { id: 'Pos_UI_0001', input: 'Kohomada oyaa ennee?', type: 'ui' }
 ];
 
 test.describe('Swift Translator - System Behavior Analysis', () => {
