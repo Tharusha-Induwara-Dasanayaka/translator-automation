@@ -41,7 +41,7 @@ const testCases = [
   { id: 'Neg_Fun_0010', input: '&&&&&&&&&&', type: 'negative' }, // Only &
   
   // 1 UI Test Case - SYSTEM SHOULD WORKn
-  { id: 'Pos_UI_0001', input: 'Kohomada oyaa ennee?', type: 'ui' }
+  { id: 'Pos_UI_0001', input: 'mama', type: 'ui' }
 ];
 
 test.describe('Swift Translator - System Behavior Analysis', () => {
